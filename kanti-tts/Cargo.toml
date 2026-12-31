@@ -1,0 +1,14 @@
+[package]
+name = "kanti-tts"
+version = "1.0.1"
+edition = "2021"
+license = "Apache-2.0"
+description = "A small English voice that speaks offline: text to speech in 254 KB, engine and voice included"
+homepage = "https://kantiai.com/?utm_source=crates&utm_medium=listing"
+repository = "https://github.com/kantiai/kanti-tts-rust"
+readme = "../README.md"
+keywords = ["tts", "text-to-speech", "speech", "offline", "voice"]
+categories = ["multimedia::audio", "accessibility"]
+
+[dependencies]
+kanti-tts-sys = { version = "1.0.1", path = "../kanti-tts-sys" }

@@ -1,0 +1,15 @@
+[package]
+name = "kanti-tts-sys"
+version = "1.0.1"
+edition = "2021"
+license = "Apache-2.0"
+description = "Raw no_std FFI bindings to the Kanti Tiny C99 text-to-speech engine"
+homepage = "https://kantiai.com"
+repository = "https://github.com/kantiai/kanti-tts-rust"
+links = "kanti_tiny_engine"
+
+[lib]
+path = "src/lib.rs"
+
+[build-dependencies]
+cc = "1.1"
